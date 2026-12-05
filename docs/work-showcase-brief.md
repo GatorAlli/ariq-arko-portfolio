@@ -97,3 +97,5 @@ Latest presentation changes: use Recent work as the chapter title; use concave s
 ## Additional personal films
 
 Added the supplied Living lyfe on 330 and Why you wanna see a good man with a broken heart films to the camera. Playback order prioritizes horizontal footage: KELLA, Living lyfe on 330, then Why you wanna see a good man with a broken heart, followed by NEPAL, Readers, and Study. Preserve the complete films with audio, use short silent previews inside the LCD, and keep source files archived locally.
+
+The local CISM Recap D1.mp4 belongs to Miscellaneous / Golf, titled CISM recap. The Miscellaneous selector places Golf immediately before Pathao (last in order) and Carats immediately after WRG.

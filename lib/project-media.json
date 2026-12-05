@@ -878,5 +878,16 @@
     "src": "/media/projects/dheu-premium-cotton.mp4",
     "preview": "/media/projects/dheu-premium-cotton-preview.mp4",
     "poster": "/media/projects/dheu-premium-cotton.webp"
+  },
+  {
+    "id": "golf-cism-recap",
+    "category": "miscellaneous",
+    "subsection": "Golf",
+    "title": "CISM recap",
+    "width": 1920,
+    "height": 1080,
+    "src": "/media/projects/golf-cism-recap.mp4",
+    "preview": "/media/projects/golf-cism-recap-preview.mp4",
+    "poster": "/media/projects/golf-cism-recap.webp"
   }
 ]
