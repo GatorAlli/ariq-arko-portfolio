@@ -889,5 +889,16 @@
     "src": "/media/projects/golf-cism-recap.mp4",
     "preview": "/media/projects/golf-cism-recap-preview.mp4",
     "poster": "/media/projects/golf-cism-recap.webp"
+  },
+  {
+    "id": "car-meet-honda",
+    "category": "miscellaneous",
+    "subsection": "Car Meet",
+    "title": "Honda car meet",
+    "width": 1080,
+    "height": 1920,
+    "src": "/media/projects/car-meet-honda.mp4",
+    "preview": "/media/projects/car-meet-honda-preview.mp4",
+    "poster": "/media/projects/car-meet-honda.webp"
   }
 ]
