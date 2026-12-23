@@ -29,8 +29,9 @@ export function ExperienceGallery({ organization, certificates = [] }: { organiz
       { label: "DRMC Science Club · Celebrating together", image: "/images/experience/science-celebration.jpg" },
       { label: "DRMC Science Club · Club team", image: "/images/experience/science-team.jpg" },
     ],
-    "Duckpeon Digital": [
-      { label: "Duckpeon Digital team gathered outdoors", image: "/images/experience/duckpeon-team.jpg" },
+    "Duckpeon": [
+      { label: "Duckpeon team gathered outdoors", image: "/images/experience/duckpeon-team.jpg" },
+      { label: "Duckpeon team in costume at a Halloween party", image: "/images/experience/duckpeon-halloween.jpg" },
     ],
     "DAKKHINNO": [
       { label: "DAKKHINNO · Raising the Bangladesh flag", image: "/images/experience/dakkhinno-bangladesh-flag.jpg" },

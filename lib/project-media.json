@@ -627,6 +627,17 @@
     "poster": "/media/projects/xforce-booth-film.webp"
   },
   {
+    "id": "xforce-khar-14-recap",
+    "category": "miscellaneous",
+    "subsection": "Xforce",
+    "title": "KHAR 14 recap",
+    "width": 1080,
+    "height": 1920,
+    "src": "/media/projects/xforce-khar-14-recap.mp4",
+    "preview": "/media/projects/xforce-khar-14-recap-preview.mp4",
+    "poster": "/media/projects/xforce-khar-14-recap.webp"
+  },
+  {
     "id": "drmcsc-reel-1",
     "category": "club-projects",
     "subsection": "DRMCSC",

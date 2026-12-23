@@ -101,3 +101,5 @@ Added the supplied Living lyfe on 330 and Why you wanna see a good man with a br
 The local CISM Recap D1.mp4 belongs to Miscellaneous / Golf, titled CISM recap. The Miscellaneous selector places Golf immediately before Pathao (last in order) and Carats immediately after WRG.
 
 The local Honda Car Meet D1.mp4 belongs to Miscellaneous / Car Meet, titled Honda car meet. Car Meet sits immediately after Carats in the selector.
+
+The local KHAR 14 Recap.mp4 belongs to Miscellaneous / Xforce, titled KHAR 14 recap, after the Xforce booth film.

@@ -14,6 +14,7 @@
 - Preserved DAKKHINNO’s eight community projects and expanded production experience with formats, named brands, and 2+ years of work.
 - Added the full set of ten supplied honors with competition scale. Corrected Oxford to Best Delegate and Notre Dame to 2022 / Intermediate IT Project.
 - Retained the additional 2021 football championship and top-scorer recognition from the résumé.
+- Added the user-supplied RoboSub 2026 result (23 December 2026): 2nd of 58 in Website, 12th in Team Video, 18th in Design Documentation; international level, Grade 12. Not externally verified.
 - Added Duke of Edinburgh Bronze / six-month completion, the 10 Minute School course, and the existing Freeland certificate link.
 - Detailed all six volunteer events (the science and language carnivals share one entry).
 - Added all seven event participations and the Nepal bungee milestone.
